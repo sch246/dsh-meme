@@ -1308,8 +1308,8 @@ window.__ModuleLoader__.load({ id: 'dsh-meme', factory: (() => {
       'img[data-meme-img],[data-slot="conversation.chat.node"] img{cursor:zoom-in}',
       INTERACTIVE_IMG_SEL.split(",").map((s) => '[data-slot="conversation.chat.node"] ' + s + " img{cursor:inherit}").join(""),
       // Chat bubble decorated sticker entrance & subtle tactile hover
-      "img[data-meme-img]{border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,.1);transition:transform .2s cubic-bezier(0.22,1,0.36,1),box-shadow .2s cubic-bezier(0.22,1,0.36,1);animation:meme-chat-in .24s cubic-bezier(0.22,1,0.36,1) both}",
-      "img[data-meme-img]:hover{transform:translateY(-2px) scale(1.025);box-shadow:0 8px 22px rgba(0,0,0,.16)}",
+      "img[data-meme-img]{border-radius:12px;box-shadow:none;transition:transform .2s cubic-bezier(0.22,1,0.36,1);animation:meme-chat-in .24s cubic-bezier(0.22,1,0.36,1) both}",
+      "img[data-meme-img]:hover{transform:translateY(-2px) scale(1.025)}",
       "@keyframes meme-chat-in{from{opacity:0;transform:translateY(4px) scale(.94)}to{opacity:1;transform:none}}",
       // Fullscreen lightbox entrance & pill badge
       '[data-meme-zoom="1"]{animation:mm-zoom-bg-in .18s ease-out}',
